@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background: linear-gradient(135deg, #74ebd5, #9face6);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+    }
+
+    form {
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        width: 100%;
+        max-width: 500px;
+    }
+
+    h1 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #333;
+    }
+
+    div {
+        margin-bottom: 15px;
+    }
+
+    label,
+    p {
+        display: block;
+        margin-bottom: 6px;
+        font-weight: bold;
+        color: #444;
+    }
+
+    input,
+    select,
+    textarea {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 14px;
+        transition: 0.3s;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+        border-color: #6c63ff;
+        outline: none;
+        box-shadow: 0 0 5px rgba(108, 99, 255, 0.5);
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+        width: auto;
+        margin-right: 5px;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        background: #6c63ff;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #5548e5;
+    }
+
+    textarea {
+        resize: vertical;
+    }
+</style>
+
+<body>
+    <form action="/submit.php">
+        <div>
+            <label for="name">Name</label>
+            <input id="name" placeholder="Enter Name" required>
+        </div>
+        <!-- phone input -->
+        <div>
+            <label for="name">Phone</label>
+            <input id="Ph" type="tel" placeholder="Enter Phone">
+        </div>
+        <!-- email input -->
+        <div>
+            <label for="email">Email</label>
+            <input id="email" placeholder="Enter Email" required>
+        </div>
+        <!-- password input -->
+        <div>
+            <label for="password">Password</label>
+            <input id="password" type="password" placeholder="Enter Password" required>
+        </div>
+        <!-- date input -->
+        <div>
+            <label for="dob">Date of birth</label>
+            <input id="dob" type="date" required>
+        </div>
+        <!-- dropdown(select input) of gender -->
+        <div>
+            <label for="gender">Gender</label>
+            <select id="gender" required>
+            <option value="" disabled selected>Select Gender
+            </option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="others">Other</option>
+            </select>
+        </div>
+        <!-- Radio buttons -->
+        <div>
+            <p>Subscription plan</p>
+            <input id="basic" type="radio" name="subscription" value="basic">
+            <label for="basic">Basic</label>
+            <input id="preminum" type="radio" name="subscription" value="preminum">
+            <label for="preminum">Preminum</label>
+            <input id="vip" type="radio" name="subscription" value="vip">
+            <label for="vip">VIP</label>
+        </div>
+        <!-- Checkbox for agree of terms -->
+        <div>
+            <input id="terms" type="checkbox" required>
+            <label for="terms">I agree to terms and conditions </label>
+        </div>
+        <!-- Text area of coments -->
+        <div>
+            <label for="coments">Coments</label>
+            <textarea id="coments" placeholder="Enter your of coments" rows="4"></textarea>
+        </div>
+        <!-- Submit button -->
+        <div>
+            <button type="submit">Submit</button>
+        </div>
+        <!-- for end of code -->
+    </form>
+</body>
+
+</html>
